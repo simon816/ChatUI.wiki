@@ -9,5 +9,5 @@ Check out the [README](https://github.com/simon816/ChatUI) for an overview of Ch
 
 ## For plugin developers
 
- * [[About the component model|component-model]]
+ * [[Library API and components|Chat-UI-Library]]
  * [[Integrating with Chat UI|integration]]
