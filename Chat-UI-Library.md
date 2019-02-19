@@ -166,6 +166,9 @@ Here is what it looks like:
 
 ![Text editor](https://raw.githubusercontent.com/simon816/ChatUI/master/doc/text_editor.png)
 
+### Usage
+
+Append new lines to the end of the editor with the * button in the margin. Clicking on a line will select that line as the active line. Clicking again puts the content into the chat text area. Set the content on that line by entering it in the chat. Buttons are provided for inserting and deleting lines at the currently selected line.
 
 # Other Utilities
 
