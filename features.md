@@ -107,5 +107,3 @@ The settings control Chat UI Library config. See details on the options here: ht
 The one additional setting is "enabled". Setting this to false immediately removes the window and from that point on normal chat is shown. Chat UI can be re-enabled with the command `/chatui enable`. It can also be disabled with the command `/chatui disable`
 
 ![Client chat settings](https://raw.githubusercontent.com/simon816/ChatUI/master/doc/client_settings.png)
-
-![Braille Canvas](https://raw.githubusercontent.com/simon816/ChatUI/master/doc/canvas_2.png)
